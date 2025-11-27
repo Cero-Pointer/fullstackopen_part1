@@ -1,7 +1,14 @@
 import { useState } from 'react'
 
 const Statistics = (props) => {
-  const StatisticsLine = ({text, value}) => <tr><td>{text}:</td> <td>{value}</td></tr>
+  const StatisticsLine = ({ text, value }) => {
+    return (
+      <tr>
+        <td>{text}:</td>
+        <td>{value}</td>
+      </tr>
+    );
+  };
   if (props.good === 0 && props.neutral === 0 && props.bad === 0) {
     return (
       <div>
